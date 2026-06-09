@@ -1,0 +1,21 @@
+# R
+renv/library/
+renv/staging/
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data
+data/*.csv
+data/*.xlsx
+data/*.parquet
+!data/.gitkeep
+!data/README.md
+
+# Outputs
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
